@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CHOMELEA | Juakali Welder</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Anton&family=Roboto+Condensed:wght@400;700&display=swap');
+    
+    body {
+      font-family: 'Roboto Condensed', sans-serif;
+    }
+    
+    .industrial-font {
+      font-family: 'Anton', sans-serif;
+    }
+
+    .hero-bg {
+      background: linear-gradient(rgba(0,0,0,0.85), rgba(0,0,0,0.9)), url('https://picsum.photos/id/1015/2000/1200') center/cover no-repeat;
+    }
+
+    .spark {
+      animation: spark 1.5s infinite alternate;
+    }
+
+    @keyframes spark {
+      0% { opacity: 0.4; }
+      100% { opacity: 1; }
+    }
+
+    .metal-button {
+      transition: all 0.3s;
+      background: linear-gradient(#4b5563, #1f2937);
+      box-shadow: 0 4px 0 #111827;
+    }
+    
+    .metal-button:hover {
+      background: linear-gradient(#6b7280, #374151);
+      transform: translateY(-2px);
+    }
+  </style>
+</head>
+<body class="bg-zinc-950 text-zinc-100">
+  <!-- Navigation -->
+  <nav class="bg-black border-b-4 border-violet-600 sticky top-0 z-50">
+    <div class="max-w-5xl mx-auto px-6 py-5 flex justify-between items-center">
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 bg-violet-700 border-4 border-zinc-300 rounded flex items-center justify-center text-2xl font-black industrial-font">J</div>
+        <div>
+          <span class="text-2xl font-black industrial-font ">CHOMELEA</span>
+          <p class="text-xs text-violet-400 -mt-1">JUAKALI WELDER</p>
+        </div>
+      </div>
+      <div class="flex items-center gap-6 text-sm">
+        <a href="#services" class="hover:text-violet-400 transition-colors">Services</a>
+        <a href="#work" class="hover:text-violet-400 transition-colors">Projects</a>
+        <a href="#contact" class="hover:text-violet-400 transition-colors">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero-bg min-h-screen flex items-center relative">
+    <div class="max-w-5xl mx-auto px-6 py-20">
+      <div class="max-w-xl">
+        <div class="inline-flex items-center gap-2 bg-violet-700/80 backdrop-blur px-5 py-2 text-sm font-bold mb-6">
+          <span class="text-zinc-300 spark">⚡</span>
+          SPARKS FLYING SINCE 2012
+        </div>
+        
+        <h1 class="text-6xl md:text-7xl font-black industrial-font leading-none  text-white">
+          NIKUCHOME...?
+        </h1>
+        <p class="text-4xl text-violet-400 mt-2">Master Welder & Fabricator</p>
+        
+        <p class="mt-8 text-lg max-w-md text-zinc-300">
+          Heavy metal work. Gates • Grills • Balconies • Trailers • Structural Welding • Repairs.<br>
+          <span class="text-violet-300">Nairobi Juakali specialist.</span>
+        </p>
+
+        <!-- Merged WhatsApp Button -->
+        <div class="mt-10">
+          <a href="https://wa.me/254793917263" 
+             target="_blank"
+             class="metal-button w-full md:w-auto text-white px-12 py-6 text-xl font-bold rounded-none flex items-center justify-center gap-4 border-2 border-violet-500 hover:border-violet-400 group">
+            <i class="fa-brands fa-whatsapp text-3xl text-green-400"></i>
+            <div>
+              MESSAGE ME ON WHATSAPP<br>
+              <span class="text-base font-normal text-violet-300">0793917263 • Fast Response</span>
+            </div>
+          </a>
+        </div>
+
+        <div class="mt-12 flex gap-8 text-sm">
+          <div>
+            <div class="text-violet-400 text-xl font-bold">500+</div>
+            <div class="text-zinc-400">Projects Completed</div>
+          </div>
+          <div>
+            <div class="text-violet-400 text-xl font-bold">12</div>
+            <div class="text-zinc-400">Years Experience</div>
+          </div>
+          <div>
+            <div class="text-violet-400 text-xl font-bold">24/7</div>
+            <div class="text-zinc-400">Emergency Repairs</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="py-20 bg-zinc-900">
+    <div class="max-w-5xl mx-auto px-6">
+      <h2 class="text-5xl industrial-font text-center mb-12 text-violet-400">WHAT I FABRICATE</h2>
+      
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="bg-zinc-950 border border-violet-800 p-8 hover:border-violet-500 transition-colors">
+          <div class="text-5xl mb-6">🛠️</div>
+          <h3 class="text-2xl font-bold">Gates & Grills</h3>
+          <p class="text-zinc-400 mt-3">Main gates, security grills, garden fences</p>
+        </div>
+        <div class="bg-zinc-950 border border-violet-800 p-8 hover:border-violet-500 transition-colors">
+          <div class="text-5xl mb-6">🚚</div>
+          <h3 class="text-2xl font-bold">Trailers & Carriers</h3>
+          <p class="text-zinc-400 mt-3">Custom trailers, roof racks, bull bars</p>
+        </div>
+        <div class="bg-zinc-950 border border-violet-800 p-8 hover:border-violet-500 transition-colors">
+          <div class="text-5xl mb-6">🏗️</div>
+          <h3 class="text-2xl font-bold">Structural Steel</h3>
+          <p class="text-zinc-400 mt-3">Columns, beams, mezzanines, stairs</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Quick Contact -->
+  <section id="contact" class="py-16 bg-gradient-to-r from-violet-950 to-zinc-900 border-t-4 border-b-4 border-violet-600">
+    <div class="max-w-4xl mx-auto px-6 text-center">
+      <h3 class="text-3xl industrial-font mb-8 text-violet-300">READY TO BUILD?</h3>
+      
+      <a href="https://wa.me/254793917263" 
+         target="_blank"
+         class="inline-flex items-center gap-4 bg-emerald-600 hover:bg-emerald-500 text-white text-2xl font-bold px-16 py-8 border-4 border-white/30 transition-all">
+        <i class="fa-brands fa-whatsapp text-4xl"></i>
+        CHAT WITH ME ON WHATSAPP
+      </a>
+      
+      <p class="mt-8 text-zinc-400">0793917263 • Nairobi • Free site visit within 20km</p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-black py-16 border-t-4 border-violet-600">
+    <div class="max-w-5xl mx-auto px-6 text-center">
+      <p class="text-2xl industrial-font">NIKUCHOME...?</p>
+      <p class="text-violet-400">JUAKALI • WELDING • FABRICATION</p>
+      
+      <div class="mt-10 text-sm text-zinc-500">
+        © 2026 Chomelea • All rights reserved<br>
+        Proudly made in the Juakali sector
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    console.log('%cGrey & Purple Juakali Welder Updated ✅', 'color: #a855f7; font-family: monospace;');
+  </script>
+</body>
+</html>
